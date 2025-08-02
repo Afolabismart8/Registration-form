@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Register</title>
+    <style>
+        body {
+            background-color:aliceblue;
+            margin: 0;
+            padding-top: 18px;
+        }
+        .social{
+            width: 50px;
+            height:50px;
+            padding-bottom: 16px;
+            padding-top: 16px;
+            padding-left: 32px;
+            padding-right: 32px;
+        }
+        .Registration {
+            text-align: center;
+            background-color: white;
+            width: 700px;
+            margin: auto;
+            border: 1px solid #cccccc;
+
+        }
+
+        .form-item {
+            font-size: 18px;
+            padding-bottom: 12px;
+            margin-bottom:36px;
+            border: 0;
+            border-bottom: 1px solid #cccccc;
+            width: 100%;
+        }
+        #input-wrapper {
+            padding-top: 80px;
+            padding-bottom: 40px;
+            padding-left: 80px;
+            padding-right: 80px;
+        }
+
+         #btn-submit {
+            background-color: #0056ff;
+             padding-top: 12px;
+             padding-bottom:12px;
+             padding-left: 25px;
+             padding-right: 25px;
+             font-size: 19px;
+             color: white;
+             border: none;
+        }
+
+         #btn{
+             padding-bottom: 20px;
+         }
+
+        #form-heading {
+            font-size: 32px;
+            padding-top: 56px;
+            padding-bottom: 32px;
+        }
+
+        #Social-wrapper{
+                background-color: aliceblue;
+        }
+
+    </style>
+
+</head>
+<body>
+<Form class="Registration">
+    <div class="reg ">
+    <h1 id="form-heading">Register</h1>
+    </div>
+    <div id="Social-wrapper">
+         <img class="social" src="img/icons8-facebook-logo-240.png" alt="facebook"/>
+        <img class="social" src="img/icons8-google-logo-240.png" alt="google"/>
+        <img class="social" src="img/icons8-github-256.png" alt="github"/>
+        <img class="social"  src="img/icons8-linkedin-logo-240.png" alt="linkedin"/>
+    </div>
+    <div id="input-wrapper">
+       <input class="form-item" type="text"  name="username" placeholder="Username"  required>
+        <br>
+        <input class="form-item" type="text"  name="email " placeholder="Email" required>
+        <br>
+        <input class="form-item" type="text"  name=password placeholder="Password" maxlength="8" required>
+        <br>
+        <input class="form-item" type="text"   name="password" placeholder="Confirm password" required>
+
+    </div>
+    <div id="btn">
+    <input id="btn-submit" type="submit" value="Register">
+    </div>
+</Form>
+</body>
+</html>
+<!-- <span>
+            <i class="fa-brands fa-google"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-github"></i>
+            <i class="fa-brands fa-linkedin"></i>
+        </span> -->
